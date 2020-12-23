@@ -83,7 +83,19 @@ edit Controls keys in the config.lua
 # Menu whitelist
 In version 1.6b you can now whitelist menu options via config.lua. 
 
-
+```lua
+Config.WhiteList = {
+[‘ip:127.0.0.1’] = false,
+[‘licence:123’] = false,
+[‘xbl:123’] = false,
+[‘live:123’] = false,
+[‘discord:123’] = false,
+[‘steam:staff1’] = true,
+[‘steam:staff2’] = true,
+[‘steam:steamhex’] = true,
+}
+```
+to get these ids you can use txadmin
 
 **Frequently Asked Questions**
 1. Is there a tutorial ? yes #fiveems-videos 
