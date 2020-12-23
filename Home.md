@@ -212,7 +212,7 @@ FiveEMS EUP Clothing by Novo get it here https://discord.gg/cGGnRpw
 Get latest releass in relasses tab, development under main branch
 1. Drag and Drop <p color='red'>FiveEMS</p> folder fo your resources folder, rename or make sure the folder is named <p color='red'>FiveEMS</p>
 <B>FOLDER MUST BE NAMED FiveEMS or it wont work!!!</B>
-2. edit the config.lua and add perms 
+2. edit the config.lua and  (v1.6 & later) add perms. Add The License Key you were sent via email. Only One License per individual, similar to keymaster. Servers in need of more than one keys please make a support ticket.
 
 `**Install for ESX Servers** remove UI folder and the entries in fxmanifest.lua, load the items.sql and the items can now be pulled from players item inventory and returned.`
 
