@@ -1,1 +1,1 @@
-All Rights Reserved 2020 CandiMods Development
+All Rights Reserved [2020 CandiMods Development](https://discord.io/candimods)
