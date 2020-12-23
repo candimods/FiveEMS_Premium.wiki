@@ -1,1 +1,2 @@
 > 1. [Vehicle Components](https://github.com/candimods/FiveEMS_Premium/wiki#ambulance-vehicle-components)
+> 2. [Stretchers and Props](https://github.com/candimods/FiveEMS_Premium/wiki#adding-more-stretchers-and-props)
