@@ -30,6 +30,18 @@ vehicle Modders should set up vehicle Collison's in zmod as normal ensure all co
 # Adding more Stretchers and Props
 you can add more stretchers now in the config.lua and in the items you can list and add props and new stretchers as they come out to your server.
 
+# Adding More Animations
+
+**References:** 
+
+1. [https://docs.fivem.net/docs/game-references/controls/](https://docs.fivem.net/docs/game-references/controls/)
+2. [https://wiki.gtanet.work/index.php?title=Animations](https://wiki.gtanet.work/index.php?title=Animations)
+
+
+when adding new animations, you wiil need to set that position of the player on the stretcher some animations positions vary, this will only work on a flat object, so all the stretchers are flat, and you can adjust the X, Y, Z coords in the tagline of the animation. 
+
+
+
 # Prop Spawning 
 Hoping to add prop spawning and emote to this thing, until then I have been using dpemotes 
 https://forum.cfx.re/t/dpemotes-1-7-390-emotes-walkingstyles-keybinding-dances-expressions-and-shared-emotes/843105/111
