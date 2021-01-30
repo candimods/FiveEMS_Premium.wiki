@@ -1,6 +1,6 @@
 Welcome to the FiveEMS wiki!
 
-The stretcher menu is designed to toggle off/on vehicle extras, as well as open and close doors, to do this match up components listed below. also compatible with multiple stretchers. Stretcher is designed to attach vehicle bonnet to vehicle bonnet, so with this concept you can add a bonnet dummy to any vehicle to make it transport capable with this script.
+menu is designed to toggle off/on vehicle extras, as well as open and close doors, to do this match up components listed below. also compatible with multiple stretchers. Stretcher is designed to attach vehicle bonnet to vehicle bonnet, so with this concept you can add a bonnet dummy to any vehicle to make it transport capable with this script.
 
 positioning of the stretcher in the ambulance can be adjust by moving the bonnet dummy up or down or left or right, or subsequently editing the config.lua placement. 
 
