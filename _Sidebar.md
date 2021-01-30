@@ -4,5 +4,4 @@
 > 3. [:new: F7 Menu](https://github.com/candimods/FiveEMS_Premium/wiki#f7-menu-new)
 > 4. [Allowlist options](https://github.com/candimods/FiveEMS_Premium/wiki#menu-whitelist)
 > 5. [How to Install](https://github.com/candimods/FiveEMS_Premium/wiki#install)
-<p> # **TV Script** </p>
-> 1. [TV Script](https://github.com/candimods/FiveEMS_Premium/wiki/TV-Script)
+> 6. [TV Script](https://github.com/candimods/FiveEMS_Premium/wiki/TV-Script)
