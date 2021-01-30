@@ -5,3 +5,4 @@
 > 4. [Allowlist options](https://github.com/candimods/FiveEMS_Premium/wiki#menu-whitelist)
 > 5. [How to Install](https://github.com/candimods/FiveEMS_Premium/wiki#install)
 **TV Script**
+> 1. [TV Script](https://github.com/candimods/FiveEMS_Premium/wiki/TV-Script)
