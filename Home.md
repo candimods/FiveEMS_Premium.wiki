@@ -40,7 +40,8 @@ you can add more stretchers now in the config.lua and in the items you can list 
 
 when adding new animations, you wiil need to set that position of the player on the stretcher some animations positions vary, this will only work on a flat object, so all the stretchers are flat, and you can adjust the X, Y, Z coords in the tagline of the animation. 
 
-
+# Coming Soon Updates...
+Revive commands for A.I. and Players in 5M MP
 
 # Prop Spawning 
 Hoping to add prop spawning and emote to this thing, until then I have been using dpemotes 
